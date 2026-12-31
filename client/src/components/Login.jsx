@@ -94,12 +94,12 @@ const name = useRef()
                                 Login
                             </h1>
 
-                            <Form onSubmit={handleSubmit}>
+                            <Form onSubmit={handleLogin}>
                                 <Form.Group className="mb-4">
                                     <Form.Label>Email</Form.Label>
                                     <Form.Control
                                         type="email"
-                                        ref={email}
+                                        ref={loginEmail}
                                         placeholder="Enter your email"
                                         required
                                     />
@@ -109,7 +109,7 @@ const name = useRef()
                                     <Form.Label>Password</Form.Label>
                                     <Form.Control
                                         type="password"
-                                        ref={password}
+                                        ref={loginPassword}
                                         placeholder="Enter your password"
                                         required
                                     />
@@ -119,6 +119,7 @@ const name = useRef()
                                     type="submit"
                                     variant="primary"
                                     className="w-100"
+                                   
                                 >
                                     Login
                                 </Button>

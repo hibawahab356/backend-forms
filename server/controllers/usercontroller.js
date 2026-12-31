@@ -21,7 +21,7 @@ const registerUser = async (req, res) => {
         const user = await User.create({
             name: userName,
             email: userEmail,
-password : userPassword
+password 
            
         })
         console.log(user)
@@ -98,66 +98,6 @@ const loginUser = async (req, res) => {
         })
     }
 }
-
-// // const loginUser = async (req, res) => {
-
-
-// //     try {
-
-// //         const { userEmail, userPassword } = req.body
-
-// //         const { password, email, _id } = await User.findOne({
-// //             email: userEmail
-// //         })
-// //         // console.log(password)
-
-// //         if (!password) {
-// //             res.status(500).json({
-// //                 success: true,
-// //                 message: "User not found",
-// //             })
-// //             return
-// //         }
-
-
-// //         const result = await bcrypt.compare(userPassword, password)
-
-// //         if (!result) {
-// //             res.status(500).json({
-// //                 success: true,
-// //                 message: "Invalid password",
-// //             })
-// //             return
-// //         }
-
-
-// //         const token =  jwt.sign({
-// //             id: _id,
-// //             email: email
-// //         }, process.env.JWT_SECRET, {
-// //             expiresIn: "1h"
-// //         })
-
-// //         console.log(token)
-
-
-
-// //         res.status(200).json({
-// //             success: true,
-// //             message: "User logged in successfully",
-// //             token
-// //         })
-// //     }
-// //     catch (error) {
-// //         console.log(error)
-// //         res.status(500).json({
-// //             success: false,
-// //             message: "Internal server error",
-// //         })
-// //     }
-// // }
-
-
 
 
 
